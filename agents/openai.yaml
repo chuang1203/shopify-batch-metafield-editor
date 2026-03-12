@@ -1,0 +1,7 @@
+interface:
+  display_name: "Shopify Batch Metafields"
+  short_description: "Bulk edit Shopify metafields from CSV or workbook"
+  default_prompt: "Use $shopify-batch-metafield-editor to update existing Shopify products in Shopify Admin from a local Shopify CSV or workbook, preferring exact handles and native Chrome GraphQL fallback when Playwright login reuse fails."
+
+policy:
+  allow_implicit_invocation: true
